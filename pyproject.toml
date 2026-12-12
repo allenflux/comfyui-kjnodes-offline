@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-kjnodes-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-KJNodes with zero runtime downloads, pure-NumPy/SciPy/PIL fallbacks for color-matcher/cv2/matplotlib, and preflight RAM/VRAM OOM protection."
+version = "1.5.3"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-kjnodes-offline"
+Upstream = "https://github.com/kijai/ComfyUI-KJNodes"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-KJNodes (Offline)"
+Icon = ""
