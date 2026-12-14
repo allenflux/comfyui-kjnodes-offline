@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-24.md)　·　[下一页](ports-26.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `SkipLayerGuidanceWanVideo`　·　菜单 `advanced/guidance`
 
-```mermaid
-flowchart LR
-    N["Skip Layer Guidance WanVideo"]
-    A["model · MODEL<br/>blocks · STRING<br/>start_percent · FLOAT<br/>end_percent · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Skip Layer Guidance WanVideo · 接线图](art/node-241.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +37,7 @@ flowchart LR
 
 工作流标识 `_AccumulateNode`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Accumulate"]
-    A["to_add · *"] -->|必填| N
-    B["accumulation · ACCUMULATION"] -->|可选| N
-    N -->|输出| Z["ACCUMULATION"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Accumulate · 接线图](art/node-242.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +51,7 @@ flowchart LR
 
 工作流标识 `_AccumulationToImageBatch`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Accumulation to Batch"]
-    A["accumulation · ACCUMULATION<br/>overlap_frames · INT<br/>overlap_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["result · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Accumulation to Batch · 接线图](art/node-243.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -92,17 +66,7 @@ flowchart LR
 
 工作流标识 `_BatchOps`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Batch Ops"]
-    A["batch · *<br/>operation · COMBO<br/>amount · INT"] -->|必填| N
-    B["batch_b · *"] -->|可选| N
-    N -->|输出| Z["output · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Ops · 接线图](art/node-244.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,17 +82,7 @@ flowchart LR
 
 工作流标识 `TensorLoopClose`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Close Tensor Loop"]
-    A["flow_control · FLOW_CONTROL<br/>processed · COMFY_MATCHTYPE_V3<br/>accumulate · BOOLEAN<br/>overlap · COMFY_DYNAMICCOMBO_V3"] -->|必填| N
-    B["stop · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["output · COMFY_MATCHTYPE_V3"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Close Tensor Loop · 接线图](art/node-245.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +99,7 @@ flowchart LR
 
 工作流标识 `_ConditionalSelect`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Conditional Select"]
-    A["condition · BOOLEAN<br/>value_if_true · *<br/>value_if_false · *"] -->|必填| N
-    N -->|输出| Z["result · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditional Select · 接线图](art/node-246.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,17 +114,7 @@ flowchart LR
 
 工作流标识 `_ImageAccumStatePack`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Image Accum State Pack"]
-    A["remaining · *<br/>previous_value · *<br/>count · *<br/>open_node_id · *<br/>另有 3 项"] -->|必填| N
-    B["accum · ACCUMULATION"] -->|可选| N
-    N -->|输出| Z["loop_state · *<br/>should_continue · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Accum State Pack · 接线图](art/node-247.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -199,15 +135,7 @@ flowchart LR
 
 工作流标识 `_ImageAccumStateUnpack`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Image Accum State Unpack"]
-    A["loop_state · *"] -->|必填| N
-    N -->|输出| Z["remaining · INT<br/>accumulation · ACCUMULATION<br/>previous_value · *<br/>accumulated_count · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Accum State Unpack · 接线图](art/node-248.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +154,7 @@ flowchart LR
 
 工作流标识 `_IntOperations`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Int Operations"]
-    A["a · INT<br/>b · INT<br/>operation · COMBO"] -->|必填| N
-    N -->|输出| Z["INT<br/>BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Int Operations · 接线图](art/node-249.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,17 +170,7 @@ flowchart LR
 
 工作流标识 `TensorLoopOpen`　·　菜单 `advanced/looping`
 
-```mermaid
-flowchart LR
-    N["Open Tensor Loop"]
-    A["mode · COMFY_DYNAMICCOMBO_V3"] -->|必填| N
-    B["initial_value · COMFY_MATCHTYPE_V3"] -->|可选| N
-    N -->|输出| Z["flow_control · FLOW_CONTROL<br/>previous_value · COMFY_MATCHTYPE_V3<br/>accumulated_count · INT<br/>current_iteration · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Open Tensor Loop · 接线图](art/node-250.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

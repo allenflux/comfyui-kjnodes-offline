@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-15.md)　·　[下一页](ports-17.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FilterZeroMasksAndCorrespondingImages`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["FilterZeroMasksAndCorrespondingImages"]
-    A["masks · MASK"] -->|必填| N
-    B["original_images · IMAGE"] -->|可选| N
-    N -->|输出| Z["non_zero_masks_out · MASK<br/>non_zero_mask_images_out · IMAGE<br/>zero_mask_images_out · IMAGE<br/>zero_mask_images_out_indexes · INDEXES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FilterZeroMasksAndCorrespondingImages · 接线图](art/node-151.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +38,7 @@ flowchart LR
 
 工作流标识 `GetMaskSizeAndCount`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Get Mask Size   Count"]
-    A["mask · MASK"] -->|必填| N
-    N -->|输出| Z["mask · MASK<br/>width · INT<br/>height · INT<br/>count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Mask Size & Count · 接线图](art/node-152.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,17 +54,7 @@ flowchart LR
 
 工作流标识 `GrowMaskWithBlur`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Grow Mask With Blur"]
-    A["mask · MASK<br/>expand · INT<br/>incremental_expandrate · FLOAT<br/>tapered_corners · BOOLEAN<br/>另有 4 项"] -->|必填| N
-    B["fill_holes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Grow Mask With Blur · 接线图](art/node-153.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,17 +76,7 @@ flowchart LR
 
 工作流标识 `ImageAndMaskPreview`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["ImageAndMaskPreview"]
-    A["mask_opacity · FLOAT<br/>mask_color · STRING<br/>pass_through · BOOLEAN"] -->|必填| N
-    B["image · IMAGE<br/>mask · MASK"] -->|可选| N
-    N -->|输出| Z["composite · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageAndMaskPreview · 接线图](art/node-154.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +95,7 @@ flowchart LR
 
 工作流标识 `MaskBatchMulti`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Mask Batch Multi"]
-    A["inputcount · INT<br/>mask_1 · MASK<br/>mask_2 · MASK"] -->|必填| N
-    N -->|输出| Z["masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Batch Multi · 接线图](art/node-155.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +110,7 @@ flowchart LR
 
 工作流标识 `OffsetMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Offset Mask"]
-    A["mask · MASK<br/>x · INT<br/>y · INT<br/>angle · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Offset Mask · 接线图](art/node-156.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,15 +130,7 @@ flowchart LR
 
 工作流标识 `RemapMaskRange`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Remap Mask Range"]
-    A["mask · MASK<br/>min · FLOAT<br/>max · FLOAT"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remap Mask Range · 接线图](art/node-157.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +145,7 @@ flowchart LR
 
 工作流标识 `ResizeMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Resize Mask"]
-    A["mask · MASK<br/>width · INT<br/>height · INT<br/>keep_proportions · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Resize Mask · 接线图](art/node-158.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +165,7 @@ flowchart LR
 
 工作流标识 `RoundMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Round Mask"]
-    A["mask · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Round Mask · 接线图](art/node-159.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -256,15 +178,7 @@ flowchart LR
 
 工作流标识 `SeparateMasks`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Separate Masks"]
-    A["mask · MASK<br/>size_threshold_width · INT<br/>size_threshold_height · INT<br/>mode · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Separate Masks · 接线图](art/node-160.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

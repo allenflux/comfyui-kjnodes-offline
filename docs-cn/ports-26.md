@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-25.md)　·　[下一页](ports-27.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ModelSaveKJ`　·　菜单 `advanced/model_merging`
 
-```mermaid
-flowchart LR
-    N["Model Save KJ"]
-    A["model · MODEL<br/>filename_prefix · STRING<br/>model_key_prefix · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Save KJ · 接线图](art/node-251.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `SetShakkerLabsUnionControlNetType`　·　菜单 `conditioning/controlnet`
 
-```mermaid
-flowchart LR
-    N["Set Shakker Labs Union ControlNet Type"]
-    A["control_net · CONTROL_NET<br/>type · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Set Shakker Labs Union ControlNet Type · 接线图](art/node-252.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `LTXVAddGuidesFromBatch`　·　菜单 `conditioning/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXVAddGuidesFromBatch"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXVAddGuidesFromBatch · 接线图](art/node-253.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,15 +71,7 @@ flowchart LR
 
 工作流标识 `AddNoiseToTrackPath`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["AddNoiseToTrackPath"]
-    A["tracks · TRACKS<br/>strength · FLOAT<br/>seed · INT<br/>noise_x_ratio · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["TRACKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AddNoiseToTrackPath · 接线图](art/node-254.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -121,15 +89,7 @@ flowchart LR
 
 工作流标识 `GetTrackRange`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["GetTrackRange"]
-    A["tracks · TRACKS<br/>start_index · INT<br/>num_frames · INT"] -->|必填| N
-    N -->|输出| Z["TRACKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![GetTrackRange · 接线图](art/node-255.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,17 +104,7 @@ flowchart LR
 
 工作流标识 `WanImageToVideoSVIPro`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["WanImageToVideoSVIPro"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>length · INT<br/>anchor_samples · LATENT<br/>另有 1 项"] -->|必填| N
-    B["prev_samples · LATENT"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![WanImageToVideoSVIPro · 接线图](art/node-256.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,17 +124,7 @@ flowchart LR
 
 工作流标识 `ImagePadForOutpaintMasked`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Image Pad For Outpaint Masked"]
-    A["image · IMAGE<br/>left · INT<br/>top · INT<br/>right · INT<br/>另有 2 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Pad For Outpaint Masked · 接线图](art/node-257.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,17 +144,7 @@ flowchart LR
 
 工作流标识 `ImagePadForOutpaintTargetSize`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Image Pad For Outpaint Target Size"]
-    A["image · IMAGE<br/>target_width · INT<br/>target_height · INT<br/>feathering · INT<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Pad For Outpaint Target Size · 接线图](art/node-258.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,17 +163,7 @@ flowchart LR
 
 工作流标识 `ImagePrepForICLora`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Image Prep For ICLora"]
-    A["reference_image · IMAGE<br/>output_width · INT<br/>output_height · INT<br/>border_width · INT"] -->|必填| N
-    B["latent_image · IMAGE<br/>latent_mask · MASK<br/>reference_mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Prep For ICLora · 接线图](art/node-259.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -263,17 +183,7 @@ flowchart LR
 
 工作流标识 `_WhileLoopClose`　·　菜单 `looping`
 
-```mermaid
-flowchart LR
-    N["While Loop Close"]
-    A["flow_control · FLOW_CONTROL<br/>condition · BOOLEAN"] -->|必填| N
-    B["initial_value0 · *<br/>initial_value1 · *<br/>initial_value2 · *<br/>initial_value3 · *<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["value0 · *<br/>value1 · *<br/>value2 · *<br/>value3 · *<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![While Loop Close · 接线图](art/node-260.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

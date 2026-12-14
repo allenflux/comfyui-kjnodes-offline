@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `WebcamCaptureCV2`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Webcam Capture CV2"]
-    A["x · INT<br/>y · INT<br/>width · INT<br/>height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Webcam Capture CV2 · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `ApplyRifleXRoPE_HunuyanVideo`　·　菜单 `KJNodes/hunyuanvideo`
 
-```mermaid
-flowchart LR
-    N["Apply RifleXRoPE HunuyanVideo"]
-    A["model · MODEL<br/>latent · LATENT<br/>k · INT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply RifleXRoPE HunuyanVideo · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +54,7 @@ flowchart LR
 
 工作流标识 `HunyuanVideoBlockLoraSelect`　·　菜单 `KJNodes/hunyuanvideo`
 
-```mermaid
-flowchart LR
-    N["Hunyuan Video Block Lora Select"]
-    A["double_blocks.0. · FLOAT<br/>double_blocks.1. · FLOAT<br/>double_blocks.2. · FLOAT<br/>double_blocks.3. · FLOAT<br/>另有 56 项"] -->|必填| N
-    N -->|输出| Z["blocks · SELECTEDDITBLOCKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan Video Block Lora Select · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,17 +126,7 @@ flowchart LR
 
 工作流标识 `HunyuanVideoEncodeKeyframesToCond`　·　菜单 `KJNodes/hunyuanvideo`
 
-```mermaid
-flowchart LR
-    N["HunyuanVideo Encode Keyframes To Cond"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>vae · VAE<br/>start_frame · IMAGE<br/>另有 6 项"] -->|必填| N
-    B["negative · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![HunyuanVideo Encode Keyframes To Cond · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +152,7 @@ flowchart LR
 
 工作流标识 `LeapfusionHunyuanI2VPatcher`　·　菜单 `KJNodes/hunyuanvideo`
 
-```mermaid
-flowchart LR
-    N["Leapfusion Hunyuan I2V Patcher"]
-    A["model · MODEL<br/>latent · LATENT<br/>index · INT<br/>start_percent · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Leapfusion Hunyuan I2V Patcher · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +170,7 @@ flowchart LR
 
 工作流标识 `BBOXToBoundingBoxKJ`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["BBOX to Bounding Box KJ"]
-    A["bbox · BBOX<br/>bbox_format · COMBO<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["bounding_box · BOUNDING_BOX"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BBOX to Bounding Box KJ · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,17 +185,7 @@ flowchart LR
 
 工作流标识 `ColorMatch`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Color Match"]
-    A["image_ref · IMAGE<br/>image_target · IMAGE<br/>method · COMBO"] -->|必填| N
-    B["strength · FLOAT<br/>multithread · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Match · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -262,15 +202,7 @@ flowchart LR
 
 工作流标识 `ColorMatchV2`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["ColorMatchV2"]
-    A["image_target · IMAGE<br/>image_ref · IMAGE<br/>method · COMBO<br/>strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ColorMatchV2 · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -287,15 +219,7 @@ flowchart LR
 
 工作流标识 `CreateGradientFromCoords`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Create Gradient From Coords"]
-    A["coordinates · STRING<br/>frame_width · INT<br/>frame_height · INT<br/>start_color · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Gradient From Coords · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -313,17 +237,7 @@ flowchart LR
 
 工作流标识 `CreateShapeImageOnPath`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Create Shape Image On Path"]
-    A["shape · COMBO<br/>coordinates · STRING<br/>frame_width · INT<br/>frame_height · INT<br/>另有 6 项"] -->|必填| N
-    B["size_multiplier · FLOAT<br/>trailing · FLOAT<br/>border_width · INT<br/>border_color · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Shape Image On Path · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

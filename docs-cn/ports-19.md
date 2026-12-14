@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-18.md)　·　[下一页](ports-20.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `VRAM_Debug`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["VRAM Debug"]
-    A["empty_cache · BOOLEAN<br/>gc_collect · BOOLEAN<br/>unload_all_models · BOOLEAN"] -->|必填| N
-    B["any_input · *<br/>image_pass · IMAGE<br/>model_pass · MODEL"] -->|可选| N
-    N -->|输出| Z["any_output · *<br/>image_pass · IMAGE<br/>model_pass · MODEL<br/>freemem_before · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VRAM Debug · 接线图](art/node-181.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,15 +43,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MemoryEfficientSageAttentionPatch`　·　菜单 `KJNodes/minimax`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Mem Eff Sage Attention Patch"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Mem Eff Sage Attention Patch · 接线图](art/node-182.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,17 +56,7 @@ flowchart LR
 
 工作流标识 `CameraPoseVisualizer`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["Camera Pose Visualizer"]
-    A["pose_file_path · STRING<br/>base_xval · FLOAT<br/>zval · FLOAT<br/>scale · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["cameractrl_poses · CAMERACTRL_POSES"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Camera Pose Visualizer · 接线图](art/node-183.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +76,7 @@ flowchart LR
 
 工作流标识 `CondPassThrough`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["CondPassThrough"]
-    B["positive · CONDITIONING<br/>negative · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CondPassThrough · 接线图](art/node-184.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,17 +91,7 @@ flowchart LR
 
 工作流标识 `ContextWindowsVisualizerKJ`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["Context Windows Visualizer (KJ)"]
-    A["frame_units · COMBO<br/>dim · INT<br/>temporal_downscale · INT<br/>num_frames · INT<br/>另有 9 项"] -->|必填| N
-    B["model · MODEL"] -->|可选| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Windows Visualizer (KJ) · 接线图](art/node-185.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,15 +117,7 @@ flowchart LR
 
 工作流标识 `DummyOut`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["Dummy Out"]
-    A["any_input · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dummy Out · 接线图](art/node-186.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +132,7 @@ flowchart LR
 
 工作流标识 `LazySwitchKJ`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["Lazy Switch KJ"]
-    A["switch · BOOLEAN<br/>on_false · *<br/>on_true · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lazy Switch KJ · 接线图](art/node-187.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +147,7 @@ flowchart LR
 
 工作流标识 `LoadVideosFromFolder`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["Load Videos From Folder"]
-    A["video · STRING<br/>force_rate · FLOAT<br/>custom_width · INT<br/>custom_height · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Videos From Folder · 接线图](art/node-188.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,15 +169,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TokenCounter`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Token Counter"]
-    A["samples · LATENT<br/>conditioning · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["samples · LATENT<br/>conditioning · CONDITIONING<br/>tokens · INT<br/>breakdown · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Token Counter · 接线图](art/node-189.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -264,15 +186,7 @@ flowchart LR
 
 工作流标识 `ModelPassThrough`　·　菜单 `KJNodes/misc`
 
-```mermaid
-flowchart LR
-    N["ModelPass"]
-    B["model · MODEL"] -->|可选| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ModelPass · 接线图](art/node-190.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-20.md)　·　[下一页](ports-22.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `DiffusionModelSelector`　·　菜单 `KJNodes/model_loaders`
 
-```mermaid
-flowchart LR
-    N["Diffusion Model Selector"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["model_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Diffusion Model Selector · 接线图](art/node-201.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `GGUFLoaderKJ`　·　菜单 `KJNodes/model_loaders`
 
-```mermaid
-flowchart LR
-    N["GGUFLoaderKJ"]
-    A["model_name · COMBO<br/>extra_model_name · COMBO<br/>dequant_dtype · COMBO<br/>patch_dtype · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![GGUFLoaderKJ · 接线图](art/node-202.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `CustomSigmas`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Custom Sigmas"]
-    A["sigmas_string · STRING<br/>interpolate_to_steps · INT"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Custom Sigmas · 接线图](art/node-203.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `FlipSigmasAdjusted`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Flip Sigmas Adjusted"]
-    A["sigmas · SIGMAS<br/>divide_by_last_sigma · BOOLEAN<br/>divide_by · FLOAT<br/>offset_by · INT"] -->|必填| N
-    N -->|输出| Z["SIGMAS<br/>sigmas_string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Flip Sigmas Adjusted · 接线图](art/node-204.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +84,7 @@ flowchart LR
 
 工作流标识 `FloatToSigmas`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Float To Sigmas"]
-    A["float_list · FLOAT"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float To Sigmas · 接线图](art/node-205.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,17 +97,7 @@ flowchart LR
 
 工作流标识 `GenerateNoise`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Generate Noise"]
-    A["width · INT<br/>height · INT<br/>batch_size · INT<br/>seed · INT<br/>另有 3 项"] -->|必填| N
-    B["model · MODEL<br/>sigmas · SIGMAS<br/>latent_channels · COMBO<br/>shape · COMBO"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Generate Noise · 接线图](art/node-206.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,17 +120,7 @@ flowchart LR
 
 工作流标识 `InjectNoiseToLatent`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Inject Noise To Latent"]
-    A["latents · LATENT<br/>strength · FLOAT<br/>noise · LATENT<br/>normalize · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK<br/>mix_randn_amount · FLOAT<br/>seed · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Inject Noise To Latent · 接线图](art/node-207.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +140,7 @@ flowchart LR
 
 工作流标识 `SigmasToFloat`　·　菜单 `KJNodes/noise`
 
-```mermaid
-flowchart LR
-    N["Sigmas To Float"]
-    A["sigmas · SIGMAS"] -->|必填| N
-    N -->|输出| Z["float · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sigmas To Float · 接线图](art/node-208.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,17 +153,7 @@ flowchart LR
 
 工作流标识 `SamplerSelfRefineVideo`　·　菜单 `KJNodes/samplers`
 
-```mermaid
-flowchart LR
-    N["SamplerSelfRefineVideo"]
-    A["input_mode · COMFY_DYNAMICCOMBO_V3<br/>certain_percentage · FLOAT<br/>uncertainty_threshold · FLOAT<br/>verbose · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    B["latent · LATENT"] -->|可选| N
-    N -->|输出| Z["SAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SamplerSelfRefineVideo · 接线图](art/node-209.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -249,15 +171,7 @@ flowchart LR
 
 工作流标识 `GetPreviewOverrideFramesKJ`　·　菜单 `KJNodes/sampling`
 
-```mermaid
-flowchart LR
-    N["Get Preview Override Frames"]
-    A["model · MODEL<br/>after_sample · LATENT IMAGE"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Preview Override Frames · 接线图](art/node-210.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

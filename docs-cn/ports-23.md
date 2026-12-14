@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-22.md)　·　[下一页](ports-24.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `WidgetToString`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Widget To String"]
-    A["id · INT<br/>widget_name · STRING<br/>return_all · BOOLEAN"] -->|必填| N
-    B["any_input · *<br/>node_title · STRING<br/>allowed_float_decimals · INT"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Widget To String · 接线图](art/node-221.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +39,7 @@ flowchart LR
 
 工作流标识 `TorchCompileControlNet`　·　菜单 `KJNodes/torchcompile`
 
-```mermaid
-flowchart LR
-    N["TorchCompileControlNet"]
-    A["controlnet · CONTROL_NET<br/>backend · COMBO<br/>fullgraph · BOOLEAN<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileControlNet · 接线图](art/node-222.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,17 +55,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelAdvanced`　·　菜单 `KJNodes/torchcompile`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelAdvanced"]
-    A["model · MODEL<br/>backend · COMBO<br/>fullgraph · BOOLEAN<br/>mode · COMBO<br/>另有 4 项"] -->|必填| N
-    B["disable_dynamic_vram · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelAdvanced · 接线图](art/node-223.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,17 +76,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelFluxAdvancedV2`　·　菜单 `KJNodes/torchcompile`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelFluxAdvancedV2"]
-    A["model · MODEL<br/>backend · COMBO<br/>fullgraph · BOOLEAN<br/>mode · COMBO<br/>另有 3 项"] -->|必填| N
-    B["dynamo_cache_size_limit · INT<br/>force_parameter_static_shapes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelFluxAdvancedV2 · 接线图](art/node-224.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,17 +97,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelWanVideoV2`　·　菜单 `KJNodes/torchcompile`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelWanVideoV2"]
-    A["model · MODEL<br/>backend · COMBO<br/>fullgraph · BOOLEAN<br/>mode · COMBO<br/>另有 3 项"] -->|必填| N
-    B["force_parameter_static_shapes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelWanVideoV2 · 接线图](art/node-225.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,15 +117,7 @@ flowchart LR
 
 工作流标识 `TorchCompileVAE`　·　菜单 `KJNodes/torchcompile`
 
-```mermaid
-flowchart LR
-    N["TorchCompileVAE"]
-    A["vae · VAE<br/>backend · COMBO<br/>fullgraph · BOOLEAN<br/>mode · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileVAE · 接线图](art/node-226.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,15 +135,7 @@ flowchart LR
 
 工作流标识 `VAEDecodeLoopKJ`　·　菜单 `KJNodes/vae`
 
-```mermaid
-flowchart LR
-    N["VAE Decode Loop KJ"]
-    A["samples · LATENT<br/>vae · VAE<br/>overlap_latent_frames · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAE Decode Loop KJ · 接线图](art/node-227.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +150,7 @@ flowchart LR
 
 工作流标识 `VAELoaderKJ`　·　菜单 `KJNodes/vae`
 
-```mermaid
-flowchart LR
-    N["VAELoader KJ"]
-    A["vae_name · COMBO<br/>device · COMBO<br/>weight_dtype · COMBO"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAELoader KJ · 接线图](art/node-228.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +165,7 @@ flowchart LR
 
 工作流标识 `VAEMergeKJ`　·　菜单 `KJNodes/vae`
 
-```mermaid
-flowchart LR
-    N["VAEMergeKJ"]
-    A["vae_1 · VAE<br/>vae_2 · VAE<br/>ratio · FLOAT"] -->|必填| N
-    N -->|输出| Z["vae · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAEMergeKJ · 接线图](art/node-229.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,15 +180,7 @@ flowchart LR
 
 工作流标识 `ApplyRifleXRoPE_WanVideo`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["Apply RifleXRoPE WanVideo"]
-    A["model · MODEL<br/>latent · LATENT<br/>k · INT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply RifleXRoPE WanVideo · 接线图](art/node-230.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

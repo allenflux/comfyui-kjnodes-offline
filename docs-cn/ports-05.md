@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `PatchFlashAttentionKJ`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Patch Flash Attention KJ"]
-    A["model · MODEL"] -->|必填| N
-    B["allow_compile · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Patch Flash Attention KJ · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +35,7 @@ flowchart LR
 
 工作流标识 `PathchSageAttentionKJ`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Patch Sage Attention KJ"]
-    A["model · MODEL<br/>sage_attention · COMBO"] -->|必填| N
-    B["allow_compile · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Patch Sage Attention KJ · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +50,7 @@ flowchart LR
 
 工作流标识 `PatchTritonVAE`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Patch Triton VAE"]
-    A["vae · VAE<br/>fuse_norm_silu · BOOLEAN<br/>channels_last · BOOLEAN<br/>int8_conv · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["vae · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Patch Triton VAE · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,15 +67,7 @@ flowchart LR
 
 工作流标识 `PiDColorBiasCorrection`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["PiD Color Bias Correction"]
-    A["model · MODEL<br/>strength · FLOAT<br/>backbone · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PiD Color Bias Correction · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,17 +82,7 @@ flowchart LR
 
 工作流标识 `PlotCoordinates`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Plot Coordinates"]
-    A["coordinates · STRING<br/>text · STRING<br/>width · INT<br/>height · INT<br/>另有 2 项"] -->|必填| N
-    B["size_multiplier · FLOAT"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>width · INT<br/>height · INT<br/>bbox_width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Plot Coordinates · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,17 +105,7 @@ flowchart LR
 
 工作流标识 `PointsEditor`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Points Editor"]
-    A["points_store · STRING<br/>coordinates · STRING<br/>neg_coordinates · STRING<br/>bbox_store · STRING<br/>另有 5 项"] -->|必填| N
-    B["bg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["positive_coords · STRING<br/>negative_coords · STRING<br/>bbox · BBOX<br/>bbox_mask · MASK<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Points Editor · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -187,15 +131,7 @@ flowchart LR
 
 工作流标识 `ScheduledCFGGuidance`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Scheduled CFG Guidance"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>cfg · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scheduled CFG Guidance · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -213,15 +149,7 @@ flowchart LR
 
 工作流标识 `StableZero123_BatchSchedule`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Stable Zero123 Batch Schedule"]
-    A["clip_vision · CLIP_VISION<br/>init_image · IMAGE<br/>vae · VAE<br/>width · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Stable Zero123 Batch Schedule · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,15 +172,7 @@ flowchart LR
 
 工作流标识 `StyleModelApplyAdvanced`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Style Model Apply Advanced"]
-    A["conditioning · CONDITIONING<br/>style_model · STYLE_MODEL<br/>clip_vision_output · CLIP_VISION_OUTPUT<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Style Model Apply Advanced · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -268,15 +188,7 @@ flowchart LR
 
 工作流标识 `SV3D_BatchSchedule`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["SV3D Batch Schedule"]
-    A["clip_vision · CLIP_VISION<br/>init_image · IMAGE<br/>vae · VAE<br/>width · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SV3D Batch Schedule · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

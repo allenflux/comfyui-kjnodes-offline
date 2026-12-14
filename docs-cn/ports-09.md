@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImageCropByMaskBatch`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Crop By Mask Batch"]
-    A["image · IMAGE<br/>masks · MASK<br/>width · INT<br/>height · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Crop By Mask Batch · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +41,7 @@ flowchart LR
 
 工作流标识 `ImageGrabPIL`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Grab PIL"]
-    A["x · INT<br/>y · INT<br/>width · INT<br/>height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Grab PIL · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `ImageGridComposite2x2`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Grid Composite 2x2"]
-    A["image1 · IMAGE<br/>image2 · IMAGE<br/>image3 · IMAGE<br/>image4 · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Grid Composite 2x2 · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +75,7 @@ flowchart LR
 
 工作流标识 `ImageGridComposite3x3`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Grid Composite 3x3"]
-    A["image1 · IMAGE<br/>image2 · IMAGE<br/>image3 · IMAGE<br/>image4 · IMAGE<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Grid Composite 3x3 · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +96,7 @@ flowchart LR
 
 工作流标识 `ImageGridtoBatch`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Grid To Batch"]
-    A["image · IMAGE<br/>columns · INT<br/>rows · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Grid To Batch · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +111,7 @@ flowchart LR
 
 工作流标识 `ImageNoiseAugmentation`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Noise Augmentation"]
-    A["image · IMAGE<br/>noise_aug_strength · FLOAT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Noise Augmentation · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +126,7 @@ flowchart LR
 
 工作流标识 `ImageNormalize_Neg1_To_1`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Normalize -1 to 1"]
-    A["images · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Normalize -1 to 1 · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -195,15 +139,7 @@ flowchart LR
 
 工作流标识 `ImageSharpenKJ`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Sharpen KJ"]
-    A["image · COMFY_MATCHTYPE_V3<br/>method · COMFY_DYNAMICCOMBO_V3"] -->|必填| N
-    N -->|输出| Z["output · COMFY_MATCHTYPE_V3"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Sharpen KJ · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -217,15 +153,7 @@ flowchart LR
 
 工作流标识 `ImageTensorList`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Tensor List"]
-    A["image1 · IMAGE<br/>image2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Tensor List · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +167,7 @@ flowchart LR
 
 工作流标识 `ImageTransformKJ`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Transform KJ"]
-    A["image · COMFY_MATCHTYPE_V3<br/>target_width · INT<br/>target_height · INT<br/>upscale_method · COMBO<br/>另有 5 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["output · COMFY_MATCHTYPE_V3<br/>output_mask · MASK<br/>bbox · BBOX<br/>bbox_mask · MASK<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Transform KJ · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

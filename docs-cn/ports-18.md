@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-17.md)　·　[下一页](ports-19.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CreateShapeMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Shape Mask"]
-    A["shape · COMBO<br/>frames · INT<br/>location_x · INT<br/>location_y · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Shape Mask · 接线图](art/node-171.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,17 +43,7 @@ flowchart LR
 
 工作流标识 `CreateShapeMaskOnPath`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Shape Mask On Path"]
-    A["shape · COMBO<br/>coordinates · STRING<br/>frame_width · INT<br/>frame_height · INT<br/>另有 2 项"] -->|必填| N
-    B["size_multiplier · FLOAT"] -->|可选| N
-    N -->|输出| Z["mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Shape Mask On Path · 接线图](art/node-172.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,17 +63,7 @@ flowchart LR
 
 工作流标识 `CreateTextOnPath`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Text On Path"]
-    A["coordinates · STRING<br/>text · STRING<br/>frame_width · INT<br/>frame_height · INT<br/>另有 4 项"] -->|必填| N
-    B["size_multiplier · FLOAT"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Text On Path · 接线图](art/node-173.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +86,7 @@ flowchart LR
 
 工作流标识 `CreateVoronoiMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Voronoi Mask"]
-    A["frames · INT<br/>num_points · INT<br/>line_width · INT<br/>speed · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Voronoi Mask · 接线图](art/node-174.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,15 +105,7 @@ flowchart LR
 
 工作流标识 `FloatToMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Float To Mask"]
-    A["input_values · FLOAT<br/>width · INT<br/>height · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float To Mask · 接线图](art/node-175.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,15 +120,7 @@ flowchart LR
 
 工作流标识 `EndRecordCUDAMemoryHistory`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["End Recording CUDAMemory History"]
-    A["input · *<br/>output_path · STRING"] -->|必填| N
-    N -->|输出| Z["input · *<br/>output_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![End Recording CUDAMemory History · 接线图](art/node-176.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -187,15 +135,7 @@ flowchart LR
 
 工作流标识 `ModelMemoryUsageFactorOverride`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["Model Memory Usage Factor Override"]
-    A["model · MODEL<br/>memory_usage_factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Memory Usage Factor Override · 接线图](art/node-177.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +149,7 @@ flowchart LR
 
 工作流标识 `ModelMemoryUseReportPatch`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["Model Memory Use Report Patch"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Memory Use Report Patch · 接线图](art/node-178.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,15 +162,7 @@ flowchart LR
 
 工作流标识 `StartRecordCUDAMemoryHistory`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["Start Recording CUDAMemory History"]
-    A["input · *<br/>enabled · COMBO<br/>context · COMBO<br/>stacks · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["input · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Start Recording CUDAMemory History · 接线图](art/node-179.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -255,15 +179,7 @@ flowchart LR
 
 工作流标识 `VisualizeCUDAMemoryHistory`　·　菜单 `KJNodes/memory`
 
-```mermaid
-flowchart LR
-    N["Visualize CUDAMemory History"]
-    A["snapshot_path · STRING"] -->|必填| N
-    N -->|输出| Z["output_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Visualize CUDAMemory History · 接线图](art/node-180.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

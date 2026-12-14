@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `BOOLConstant`　·　菜单 `KJNodes/constants`
 
-```mermaid
-flowchart LR
-    N["BOOL Constant"]
-    A["value · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["value · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BOOL Constant · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `FloatConstant`　·　菜单 `KJNodes/constants`
 
-```mermaid
-flowchart LR
-    N["Float Constant"]
-    A["value · FLOAT"] -->|必填| N
-    N -->|输出| Z["value · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float Constant · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,15 +47,7 @@ flowchart LR
 
 工作流标识 `INTConstant`　·　菜单 `KJNodes/constants`
 
-```mermaid
-flowchart LR
-    N["INT Constant"]
-    A["value · INT"] -->|必填| N
-    N -->|输出| Z["value · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![INT Constant · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +60,7 @@ flowchart LR
 
 工作流标识 `StringConstant`　·　菜单 `KJNodes/constants`
 
-```mermaid
-flowchart LR
-    N["String Constant"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Constant · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +73,7 @@ flowchart LR
 
 工作流标识 `StringConstantMultiline`　·　菜单 `KJNodes/constants`
 
-```mermaid
-flowchart LR
-    N["String Constant Multiline"]
-    A["string · STRING<br/>strip_newlines · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Constant Multiline · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,17 +87,7 @@ flowchart LR
 
 工作流标识 `CustomControlNetWeightsFluxFromList`　·　菜单 `KJNodes/controlnet`
 
-```mermaid
-flowchart LR
-    N["Custom ControlNet Weights Flux From List"]
-    A["list_of_floats · FLOAT"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS<br/>autosize · ACNAUTOSIZE"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Custom ControlNet Weights Flux From List · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +104,7 @@ flowchart LR
 
 工作流标识 `CreateAudioMask`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["Create Audio Mask"]
-    A["invert · BOOLEAN<br/>frames · INT<br/>scale · FLOAT<br/>audio_path · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Audio Mask · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +122,7 @@ flowchart LR
 
 工作流标识 `CreateFadeMask`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["Create Fade Mask"]
-    A["invert · BOOLEAN<br/>frames · INT<br/>width · INT<br/>height · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Fade Mask · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +143,7 @@ flowchart LR
 
 工作流标识 `PatchModelPatcherOrder`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["Patch Model Patcher Order"]
-    A["model · MODEL<br/>patch_order · COMBO<br/>full_load · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Patch Model Patcher Order · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +158,7 @@ flowchart LR
 
 工作流标识 `TorchCompileCosmosModel`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileCosmosModel"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileCosmosModel · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-16.md)　·　[下一页](ports-18.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `SplitBboxes`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Split Bboxes"]
-    A["bboxes · BBOX BOUNDING_BOX<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["bboxes_a · BBOX<br/>bboxes_b · BBOX"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Split Bboxes · 接线图](art/node-161.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `ConditioningMultiCombine`　·　菜单 `KJNodes/masking/conditioning`
 
-```mermaid
-flowchart LR
-    N["Conditioning Multi Combine"]
-    A["inputcount · INT<br/>operation · COMBO<br/>conditioning_1 · CONDITIONING<br/>conditioning_2 · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["combined · CONDITIONING<br/>inputcount · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning Multi Combine · 接线图](art/node-162.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `ConditioningSetMaskAndCombine`　·　菜单 `KJNodes/masking/conditioning`
 
-```mermaid
-flowchart LR
-    N["ConditioningSetMaskAndCombine"]
-    A["positive_1 · CONDITIONING<br/>negative_1 · CONDITIONING<br/>positive_2 · CONDITIONING<br/>negative_2 · CONDITIONING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["combined_positive · CONDITIONING<br/>combined_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ConditioningSetMaskAndCombine · 接线图](art/node-163.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +75,7 @@ flowchart LR
 
 工作流标识 `ConditioningSetMaskAndCombine3`　·　菜单 `KJNodes/masking/conditioning`
 
-```mermaid
-flowchart LR
-    N["ConditioningSetMaskAndCombine3"]
-    A["positive_1 · CONDITIONING<br/>negative_1 · CONDITIONING<br/>positive_2 · CONDITIONING<br/>negative_2 · CONDITIONING<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["combined_positive · CONDITIONING<br/>combined_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ConditioningSetMaskAndCombine3 · 接线图](art/node-164.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +101,7 @@ flowchart LR
 
 工作流标识 `ConditioningSetMaskAndCombine4`　·　菜单 `KJNodes/masking/conditioning`
 
-```mermaid
-flowchart LR
-    N["ConditioningSetMaskAndCombine4"]
-    A["positive_1 · CONDITIONING<br/>negative_1 · CONDITIONING<br/>positive_2 · CONDITIONING<br/>negative_2 · CONDITIONING<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["combined_positive · CONDITIONING<br/>combined_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ConditioningSetMaskAndCombine4 · 接线图](art/node-165.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -171,15 +131,7 @@ flowchart LR
 
 工作流标识 `ConditioningSetMaskAndCombine5`　·　菜单 `KJNodes/masking/conditioning`
 
-```mermaid
-flowchart LR
-    N["ConditioningSetMaskAndCombine5"]
-    A["positive_1 · CONDITIONING<br/>negative_1 · CONDITIONING<br/>positive_2 · CONDITIONING<br/>negative_2 · CONDITIONING<br/>另有 17 项"] -->|必填| N
-    N -->|输出| Z["combined_positive · CONDITIONING<br/>combined_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ConditioningSetMaskAndCombine5 · 接线图](art/node-166.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -213,15 +165,7 @@ flowchart LR
 
 工作流标识 `CreateFadeMaskAdvanced`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Fade Mask Advanced"]
-    A["points_string · STRING<br/>invert · BOOLEAN<br/>frames · INT<br/>width · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Fade Mask Advanced · 接线图](art/node-167.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,15 +183,7 @@ flowchart LR
 
 工作流标识 `CreateFluidMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Fluid Mask"]
-    A["invert · BOOLEAN<br/>frames · INT<br/>width · INT<br/>height · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Fluid Mask · 接线图](art/node-168.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -269,15 +205,7 @@ flowchart LR
 
 工作流标识 `CreateGradientMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Gradient Mask"]
-    A["invert · BOOLEAN<br/>frames · INT<br/>width · INT<br/>height · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Gradient Mask · 接线图](art/node-169.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -293,15 +221,7 @@ flowchart LR
 
 工作流标识 `CreateMagicMask`　·　菜单 `KJNodes/masking/generate`
 
-```mermaid
-flowchart LR
-    N["Create Magic Mask"]
-    A["frames · INT<br/>depth · INT<br/>distortion · FLOAT<br/>seed · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK<br/>mask_inverted · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Magic Mask · 接线图](art/node-170.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

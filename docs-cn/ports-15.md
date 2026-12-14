@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-14.md)　·　[下一页](ports-16.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `BatchCropFromMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Batch Crop From Mask"]
-    A["original_images · IMAGE<br/>masks · MASK<br/>crop_size_mult · FLOAT<br/>bbox_smooth_alpha · FLOAT"] -->|必填| N
-    N -->|输出| Z["original_images · IMAGE<br/>cropped_images · IMAGE<br/>bboxes · BBOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Crop From Mask · 接线图](art/node-141.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +41,7 @@ flowchart LR
 
 工作流标识 `BatchCropFromMaskAdvanced`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Batch Crop From Mask Advanced"]
-    A["original_images · IMAGE<br/>masks · MASK<br/>crop_size_mult · FLOAT<br/>bbox_smooth_alpha · FLOAT"] -->|必填| N
-    N -->|输出| Z["original_images · IMAGE<br/>cropped_images · IMAGE<br/>cropped_masks · MASK<br/>combined_crop_image · IMAGE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Crop From Mask Advanced · 接线图](art/node-142.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,15 +65,7 @@ flowchart LR
 
 工作流标识 `BatchUncrop`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Batch Uncrop"]
-    A["original_images · IMAGE<br/>cropped_images · IMAGE<br/>bboxes · BBOX BOUNDING_BOX<br/>border_blending · FLOAT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Uncrop · 接线图](art/node-143.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,17 +86,7 @@ flowchart LR
 
 工作流标识 `BatchUncropAdvanced`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Batch Uncrop Advanced"]
-    A["original_images · IMAGE<br/>cropped_images · IMAGE<br/>cropped_masks · MASK<br/>combined_crop_mask · MASK<br/>另有 5 项"] -->|必填| N
-    B["combined_bounding_box · BBOX BOUNDING_BOX"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Uncrop Advanced · 接线图](art/node-144.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,15 +108,7 @@ flowchart LR
 
 工作流标识 `BboxToInt`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Bbox To Int"]
-    A["bboxes · BBOX BOUNDING_BOX<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["x_min · INT<br/>y_min · INT<br/>width · INT<br/>height · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Bbox To Int · 接线图](art/node-145.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -169,15 +127,7 @@ flowchart LR
 
 工作流标识 `BboxVisualize`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Bbox Visualize"]
-    A["images · IMAGE<br/>bboxes · BBOX BOUNDING_BOX<br/>line_width · INT<br/>bbox_format · COMBO"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Bbox Visualize · 接线图](art/node-146.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -193,17 +143,7 @@ flowchart LR
 
 工作流标识 `BlockifyMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Blockify Mask"]
-    A["masks · MASK<br/>block_size · INT"] -->|必填| N
-    B["device · COMBO"] -->|可选| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Blockify Mask · 接线图](art/node-147.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,15 +158,7 @@ flowchart LR
 
 工作流标识 `ColorToMask`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Color To Mask"]
-    A["images · IMAGE<br/>invert · BOOLEAN<br/>red · INT<br/>green · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color To Mask · 接线图](art/node-148.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +177,7 @@ flowchart LR
 
 工作流标识 `ConsolidateMasksKJ`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Consolidate Masks"]
-    A["masks · MASK<br/>width · INT<br/>height · INT<br/>padding · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Consolidate Masks · 接线图](art/node-149.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -269,17 +193,7 @@ flowchart LR
 
 工作流标识 `DrawMaskOnImage`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Draw Mask On Image"]
-    A["image · IMAGE<br/>mask · MASK<br/>color · STRING"] -->|必填| N
-    B["device · COMBO"] -->|可选| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Draw Mask On Image · 接线图](art/node-150.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

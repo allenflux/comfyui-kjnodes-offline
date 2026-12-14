@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-26.md)
 
@@ -12,17 +12,7 @@
 
 工作流标识 `_WhileLoopOpen`　·　菜单 `looping`
 
-```mermaid
-flowchart LR
-    N["While Loop Open"]
-    A["condition · BOOLEAN"] -->|必填| N
-    B["initial_value0 · *<br/>initial_value1 · *<br/>initial_value2 · *<br/>initial_value3 · *<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["FLOW_CONTROL<br/>value0 · *<br/>value1 · *<br/>value2 · *<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![While Loop Open · 接线图](art/node-261.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

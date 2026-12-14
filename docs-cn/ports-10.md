@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImageUncropByMask`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Uncrop By Mask"]
-    A["destination · IMAGE<br/>source · IMAGE<br/>mask · MASK<br/>bbox · BBOX BOUNDING_BOX"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Uncrop By Mask · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +37,7 @@ flowchart LR
 
 工作流标识 `ImageUpscaleWithModelBatched`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Image Upscale With Model Batched"]
-    A["upscale_model · UPSCALE_MODEL<br/>images · IMAGE<br/>per_batch · INT"] -->|必填| N
-    B["downscale_ratio · FLOAT<br/>downscale_method · COMBO<br/>precision · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Upscale With Model Batched · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,17 +55,7 @@ flowchart LR
 
 工作流标识 `ImageBatchRepeatInterleaving`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["ImageBatchRepeatInterleaving"]
-    A["images · IMAGE<br/>repeats · INT"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageBatchRepeatInterleaving · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +71,7 @@ flowchart LR
 
 工作流标识 `ImageConcanate`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["ImageConcanate"]
-    A["image1 · COMFY_MATCHTYPE_V3<br/>image2 · IMAGE MASK<br/>direction · COMBO<br/>match_image_size · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["output · COMFY_MATCHTYPE_V3"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageConcanate · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,17 +87,7 @@ flowchart LR
 
 工作流标识 `ImagePadKJ`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["ImagePad KJ"]
-    A["image · IMAGE<br/>left · INT<br/>right · INT<br/>top · INT<br/>另有 4 项"] -->|必填| N
-    B["mask · MASK<br/>target_width · INT<br/>target_height · INT"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImagePad KJ · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +111,7 @@ flowchart LR
 
 工作流标识 `ImagePass`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["ImagePass"]
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImagePass · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +124,7 @@ flowchart LR
 
 工作流标识 `InsertImageBatchByIndexes`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Insert Image Batch By Indexes"]
-    A["images · IMAGE<br/>images_to_insert · IMAGE<br/>insert_indexes · INDEXES"] -->|必填| N
-    N -->|输出| Z["images_after_insert · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Insert Image Batch By Indexes · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,17 +139,7 @@ flowchart LR
 
 工作流标识 `InsertImagesToBatchIndexed`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Insert Images To Batch Indexed"]
-    A["original_images · IMAGE<br/>images_to_insert · IMAGE<br/>indexes · STRING"] -->|必填| N
-    B["mode · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Insert Images To Batch Indexed · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +155,7 @@ flowchart LR
 
 工作流标识 `LoadAndResizeImage`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Load   Resize Image"]
-    A["image · COMBO<br/>resize · BOOLEAN<br/>width · INT<br/>height · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>width · INT<br/>height · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load & Resize Image · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,17 +180,7 @@ flowchart LR
 
 工作流标识 `LoadImagesFromFolderKJ`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Load Images From Folder (KJ)"]
-    A["folder · STRING<br/>width · INT<br/>height · INT<br/>keep_aspect_ratio · COMBO"] -->|必填| N
-    B["image_load_cap · INT<br/>start_index · INT<br/>include_subfolders · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>count · INT<br/>image_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Images From Folder (KJ) · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

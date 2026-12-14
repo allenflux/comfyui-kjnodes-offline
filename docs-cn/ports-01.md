@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `AppendInstanceDiffusionTracking`　·　菜单 `KJNodes/InstanceDiffusion`
 
-```mermaid
-flowchart LR
-    N["AppendInstanceDiffusionTracking"]
-    A["tracking_1 · TRACKING<br/>tracking_2 · TRACKING"] -->|必填| N
-    B["prompt_1 · STRING<br/>prompt_2 · STRING"] -->|可选| N
-    N -->|输出| Z["tracking · TRACKING<br/>prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AppendInstanceDiffusionTracking · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +38,7 @@ flowchart LR
 
 工作流标识 `CreateInstanceDiffusionTracking`　·　菜单 `KJNodes/InstanceDiffusion`
 
-```mermaid
-flowchart LR
-    N["CreateInstanceDiffusionTracking"]
-    A["coordinates · STRING<br/>width · INT<br/>height · INT<br/>bbox_width · INT<br/>另有 4 项"] -->|必填| N
-    B["size_multiplier · FLOAT<br/>fit_in_frame · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["tracking · TRACKING<br/>prompt · STRING<br/>width · INT<br/>height · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CreateInstanceDiffusionTracking · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -85,15 +65,7 @@ flowchart LR
 
 工作流标识 `DrawInstanceDiffusionTracking`　·　菜单 `KJNodes/InstanceDiffusion`
 
-```mermaid
-flowchart LR
-    N["DrawInstanceDiffusionTracking"]
-    A["image · IMAGE<br/>tracking · TRACKING<br/>box_line_width · INT<br/>draw_text · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DrawInstanceDiffusionTracking · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +83,7 @@ flowchart LR
 
 工作流标识 `AudioConcatenate`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["AudioConcatenate"]
-    A["audio1 · AUDIO<br/>audio2 · AUDIO<br/>direction · COMBO"] -->|必填| N
-    N -->|输出| Z["AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AudioConcatenate · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +98,7 @@ flowchart LR
 
 工作流标识 `ImageTransformByNormalizedAmplitude`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["ImageTransformByNormalizedAmplitude"]
-    A["normalized_amp · NORMALIZED_AMPLITUDE<br/>zoom_scale · FLOAT<br/>x_offset · INT<br/>y_offset · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageTransformByNormalizedAmplitude · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +116,7 @@ flowchart LR
 
 工作流标识 `NormalizedAmplitudeToFloatList`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["NormalizedAmplitudeToFloatList"]
-    A["normalized_amp · NORMALIZED_AMPLITUDE"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NormalizedAmplitudeToFloatList · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,15 +129,7 @@ flowchart LR
 
 工作流标识 `NormalizedAmplitudeToMask`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["NormalizedAmplitudeToMask"]
-    A["normalized_amp · NORMALIZED_AMPLITUDE<br/>width · INT<br/>height · INT<br/>frame_offset · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NormalizedAmplitudeToMask · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -210,15 +150,7 @@ flowchart LR
 
 工作流标识 `OffsetMaskByNormalizedAmplitude`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["OffsetMaskByNormalizedAmplitude"]
-    A["normalized_amp · NORMALIZED_AMPLITUDE<br/>mask · MASK<br/>x · INT<br/>y · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![OffsetMaskByNormalizedAmplitude · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,17 +168,7 @@ flowchart LR
 
 工作流标识 `PlaySoundKJ`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["PlaySoundKJ"]
-    A["audio_path · STRING<br/>mode · COMBO<br/>volume · FLOAT<br/>duration · FLOAT"] -->|必填| N
-    B["any_input · *<br/>audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["any_output · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PlaySoundKJ · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -266,15 +188,7 @@ flowchart LR
 
 工作流标识 `SoundReactive`　·　菜单 `KJNodes/audio`
 
-```mermaid
-flowchart LR
-    N["Sound Reactive"]
-    A["sound_level · FLOAT<br/>start_range_hz · INT<br/>end_range_hz · INT<br/>multiplier · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["sound_level · FLOAT<br/>sound_level_int · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sound Reactive · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

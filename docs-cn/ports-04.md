@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FluxBlockLoraSelect`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Flux Block Lora Select"]
-    A["double_blocks.0. · FLOAT<br/>double_blocks.1. · FLOAT<br/>double_blocks.2. · FLOAT<br/>double_blocks.3. · FLOAT<br/>另有 53 项"] -->|必填| N
-    N -->|输出| Z["blocks · SELECTEDDITBLOCKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Flux Block Lora Select · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -98,17 +90,7 @@ flowchart LR
 
 工作流标识 `GLIGENTextBoxApplyBatchCoords`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["GLIGENTextBoxApplyBatchCoords"]
-    A["conditioning_to · CONDITIONING<br/>latents · LATENT<br/>clip · CLIP<br/>gligen_textbox_model · GLIGEN<br/>另有 4 项"] -->|必填| N
-    B["size_multiplier · FLOAT"] -->|可选| N
-    N -->|输出| Z["conditioning · CONDITIONING<br/>coord_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![GLIGENTextBoxApplyBatchCoords · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +112,7 @@ flowchart LR
 
 工作流标识 `Ideogram4OptimizationsKJ`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Ideogram4 Optimizations KJ"]
-    A["model · MODEL<br/>chunk_ffn · BOOLEAN<br/>ffn_chunks · INT<br/>ffn_seq_threshold · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Ideogram4 Optimizations KJ · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +129,7 @@ flowchart LR
 
 工作流标识 `InterpolateCoords`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Interpolate Coords"]
-    A["coordinates · STRING<br/>interpolation_curve · FLOAT"] -->|必填| N
-    N -->|输出| Z["coordinates · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Interpolate Coords · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +143,7 @@ flowchart LR
 
 工作流标识 `Krea2PromptWeight`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Krea2 Prompt Weight"]
-    A["clip · CLIP<br/>model · MODEL<br/>text · STRING<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Krea2 Prompt Weight · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,17 +160,7 @@ flowchart LR
 
 工作流标识 `LatentInpaintTTM`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Latent Inpaint TTM"]
-    A["model · MODEL<br/>steps · INT"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Inpaint TTM · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +175,7 @@ flowchart LR
 
 工作流标识 `MiniMaxChunkFeedForward`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chunk FeedForward"]
-    A["model · MODEL<br/>chunks · INT<br/>seq_threshold · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chunk FeedForward · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,15 +190,7 @@ flowchart LR
 
 工作流标识 `MiniMaxLowVRAMAttention`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Low VRAM Attention"]
-    A["model · MODEL<br/>head_chunks · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Low VRAM Attention · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -272,15 +204,7 @@ flowchart LR
 
 工作流标识 `ModelPatchTorchSettings`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Model Patch Torch Settings"]
-    A["model · MODEL<br/>enable_fp16_accumulation · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Patch Torch Settings · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -294,15 +218,7 @@ flowchart LR
 
 工作流标识 `NABLA_AttentionKJ`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["NABLA Attention KJ"]
-    A["model · MODEL<br/>latent · LATENT<br/>window_time · INT<br/>window_width · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NABLA Attention KJ · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CrossFadeImages`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Cross Fade Images"]
-    A["images_1 · IMAGE<br/>images_2 · IMAGE<br/>interpolation · COMBO<br/>transition_start_index · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cross Fade Images · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +40,7 @@ flowchart LR
 
 工作流标识 `CrossFadeImagesMulti`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Cross Fade Images Multi"]
-    A["inputcount · INT<br/>image_1 · IMAGE<br/>interpolation · COMBO<br/>transitioning_frames · INT"] -->|必填| N
-    B["image_2 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cross Fade Images Multi · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `CutAndDragOnPath`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Cut And Drag On Path"]
-    A["image · IMAGE<br/>coordinates · STRING<br/>mask · MASK<br/>frame_width · INT<br/>另有 2 项"] -->|必填| N
-    B["bg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cut And Drag On Path · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,17 +77,7 @@ flowchart LR
 
 工作流标识 `DecodeAndSaveVideo`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Decode and Save Video"]
-    A["video_latent · LATENT<br/>fps · FLOAT<br/>filename_prefix · STRING<br/>format · COMBO<br/>另有 3 项"] -->|必填| N
-    B["audio_latent · LATENT<br/>audio_vae · VAE"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Decode and Save Video · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,15 +99,7 @@ flowchart LR
 
 工作流标识 `EncodeVideoComponents`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Encode Video Components"]
-    A["video · VIDEO<br/>vae · VAE<br/>width · INT<br/>height · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>audio · AUDIO<br/>fps · FLOAT<br/>frame_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Encode Video Components · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,17 +121,7 @@ flowchart LR
 
 工作流标识 `GetImageRangeFromBatch`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Get Image or Mask Range From Batch"]
-    A["start_index · INT<br/>num_frames · INT"] -->|必填| N
-    B["images · IMAGE<br/>masks · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Image or Mask Range From Batch · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,15 +138,7 @@ flowchart LR
 
 工作流标识 `GetImageSizeAndCount`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Get Image Size   Count"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>width · INT<br/>height · INT<br/>count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Image Size & Count · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,15 +154,7 @@ flowchart LR
 
 工作流标识 `GetImagesFromBatchIndexed`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Get Images From Batch Indexed"]
-    A["images · IMAGE<br/>indexes · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Images From Batch Indexed · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -240,15 +168,7 @@ flowchart LR
 
 工作流标识 `GetLatentSizeAndCount`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Get Latent Size   Count"]
-    A["latent · LATENT"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>batch_size · INT<br/>channels · INT<br/>frames · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Latent Size & Count · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -266,15 +186,7 @@ flowchart LR
 
 工作流标识 `GradientToFloat`　·　菜单 `KJNodes/image`
 
-```mermaid
-flowchart LR
-    N["Gradient To Float"]
-    A["image · IMAGE<br/>steps · INT"] -->|必填| N
-    N -->|输出| Z["float_x · FLOAT<br/>float_y · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gradient To Float · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

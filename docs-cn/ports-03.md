@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `TorchCompileLTXModel`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileLTXModel"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileLTXModel · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelFluxAdvanced`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelFluxAdvanced"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelFluxAdvanced · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,15 +47,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelHyVideo`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelHyVideo"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelHyVideo · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +60,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelQwenImage`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelQwenImage"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelQwenImage · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +73,7 @@ flowchart LR
 
 工作流标识 `TorchCompileModelWanVideo`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["TorchCompileModelWanVideo"]
-    A["model · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TorchCompileModelWanVideo · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +86,7 @@ flowchart LR
 
 工作流标识 `WanVideoTeaCacheKJ`　·　菜单 `KJNodes/deprecated`
 
-```mermaid
-flowchart LR
-    N["WanVideo Tea Cache (native)"]
-    A["model · MODEL<br/>rel_l1_thresh · FLOAT<br/>start_percent · FLOAT<br/>end_percent · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![WanVideo Tea Cache (native) · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,15 +104,7 @@ flowchart LR
 
 工作流标识 `CFGZeroStarAndInit`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["CFG Zero Star/Init"]
-    A["model · MODEL<br/>use_zero_init · BOOLEAN<br/>zero_init_steps · INT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CFG Zero Star/Init · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +119,7 @@ flowchart LR
 
 工作流标识 `CheckpointPerturbWeights`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["CheckpointPerturbWeights"]
-    A["model · MODEL<br/>joint_blocks · FLOAT<br/>final_layer · FLOAT<br/>rest_of_the_blocks · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CheckpointPerturbWeights · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,15 +138,7 @@ flowchart LR
 
 工作流标识 `FastPreview`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Fast Preview"]
-    A["image · IMAGE<br/>format · COMBO<br/>max_size · INT"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Fast Preview · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +154,7 @@ flowchart LR
 
 工作流标识 `FastPreviewBatch`　·　菜单 `KJNodes/experimental`
 
-```mermaid
-flowchart LR
-    N["Fast Preview Batch"]
-    A["input · IMAGE MASK<br/>max_thumb_size · INT<br/>crf · INT<br/>max_grid_frames · INT"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Fast Preview Batch · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

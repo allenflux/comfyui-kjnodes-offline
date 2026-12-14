@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-13.md)　·　[下一页](ports-15.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LTX2MemoryEfficientSageAttentionPatch`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 Mem Eff Sage Attention Patch"]
-    A["model · MODEL<br/>triton_kernels · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 Mem Eff Sage Attention Patch · 接线图](art/node-131.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,17 +35,7 @@ flowchart LR
 
 工作流标识 `LTX2_NAG`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 NAG"]
-    A["model · MODEL<br/>nag_scale · FLOAT<br/>nag_alpha · FLOAT<br/>nag_tau · FLOAT"] -->|必填| N
-    B["nag_cond_video · CONDITIONING<br/>nag_cond_audio · CONDITIONING<br/>inplace · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 NAG · 接线图](art/node-132.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,17 +54,7 @@ flowchart LR
 
 工作流标识 `LTX2SamplingPreviewOverride`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 Sampling Preview Override"]
-    A["model · MODEL<br/>preview_rate · FLOAT INT"] -->|必填| N
-    B["latent_upscale_model · LATENT_UPSCALE_MODEL<br/>vae · VAE"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 Sampling Preview Override · 接线图](art/node-133.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -98,15 +70,7 @@ flowchart LR
 
 工作流标识 `LTXVChunkFeedForward`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXV Chunk FeedForward"]
-    A["model · MODEL<br/>chunks · INT<br/>dim_threshold · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXV Chunk FeedForward · 接线图](art/node-134.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -121,15 +85,7 @@ flowchart LR
 
 工作流标识 `LTXVEnhanceAVideoKJ`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXV Enhance A Video KJ"]
-    A["model · MODEL<br/>latent · LATENT<br/>weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXV Enhance A Video KJ · 接线图](art/node-135.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,15 +100,7 @@ flowchart LR
 
 工作流标识 `LTXVAddGuideMulti`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXVAddGuideMulti"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXVAddGuideMulti · 接线图](art/node-136.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -171,17 +119,7 @@ flowchart LR
 
 工作流标识 `LTXVAudioVideoMask`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXVAudioVideoMask"]
-    A["video_fps · FLOAT<br/>video_start_time · FLOAT<br/>video_end_time · FLOAT<br/>audio_start_time · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["video_latent · LATENT<br/>audio_latent · LATENT<br/>existing_mask_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["video_latent · LATENT<br/>audio_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXVAudioVideoMask · 接线图](art/node-137.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +141,7 @@ flowchart LR
 
 工作流标识 `LTXVImgToVideoInplaceKJ`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTXVImgToVideoInplaceKJ"]
-    A["vae · VAE<br/>latent · LATENT<br/>num_images · COMFY_DYNAMICCOMBO_V3"] -->|必填| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTXVImgToVideoInplaceKJ · 接线图](art/node-138.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +156,7 @@ flowchart LR
 
 工作流标识 `DownloadAndLoadCLIPSeg`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["(Down)load CLIPSeg"]
-    A["model · COMBO"] -->|必填| N
-    N -->|输出| Z["clipseg_model · CLIPSEGMODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![(Down)load CLIPSeg · 接线图](art/node-139.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,17 +169,7 @@ flowchart LR
 
 工作流标识 `BatchCLIPSeg`　·　菜单 `KJNodes/masking`
 
-```mermaid
-flowchart LR
-    N["Batch CLIPSeg"]
-    A["images · IMAGE<br/>text · STRING<br/>threshold · FLOAT<br/>binary_mask · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    B["blur_sigma · FLOAT<br/>opt_model · CLIPSEGMODEL<br/>prev_mask · MASK<br/>image_bg_level · FLOAT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["Mask · MASK<br/>Image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch CLIPSeg · 接线图](art/node-140.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

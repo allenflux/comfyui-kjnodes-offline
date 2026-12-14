@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-12.md)　·　[下一页](ports-14.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `GetLatentsFromBatchIndexed`　·　菜单 `KJNodes/latents`
 
-```mermaid
-flowchart LR
-    N["Get Latents From Batch Indexed"]
-    A["latents · LATENT<br/>indexes · STRING<br/>latent_format · COMBO"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Latents From Batch Indexed · 接线图](art/node-121.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `InsertLatentToIndexed`　·　菜单 `KJNodes/latents`
 
-```mermaid
-flowchart LR
-    N["Insert Latent To Index"]
-    A["source · LATENT<br/>destination · LATENT<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Insert Latent To Index · 接线图](art/node-122.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `PreviewLatentNoiseMask`　·　菜单 `KJNodes/latents`
 
-```mermaid
-flowchart LR
-    N["PreviewLatentNoiseMask"]
-    A["latent · LATENT"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PreviewLatentNoiseMask · 接线图](art/node-123.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,17 +64,7 @@ flowchart LR
 
 工作流标识 `DiTBlockLoraLoader`　·　菜单 `KJNodes/lora`
 
-```mermaid
-flowchart LR
-    N["DiT Block Lora Loader"]
-    A["model · MODEL<br/>strength_model · FLOAT"] -->|必填| N
-    B["lora_name · COMBO<br/>opt_lora_path · STRING<br/>blocks · SELECTEDDITBLOCKS"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>rank · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DiT Block Lora Loader · 接线图](art/node-124.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +82,7 @@ flowchart LR
 
 工作流标识 `LoraExtractKJ`　·　菜单 `KJNodes/lora`
 
-```mermaid
-flowchart LR
-    N["LoraExtractKJ"]
-    A["finetuned · MODEL CLIP<br/>original · MODEL CLIP<br/>filename_prefix · STRING<br/>rank · INT<br/>另有 7 项"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoraExtractKJ · 接线图](art/node-125.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +106,7 @@ flowchart LR
 
 工作流标识 `LoraReduceRankKJ`　·　菜单 `KJNodes/lora`
 
-```mermaid
-flowchart LR
-    N["LoraReduceRank"]
-    A["lora_name · COMBO<br/>new_rank · INT<br/>dynamic_method · COMBO<br/>dynamic_param · FLOAT<br/>另有 2 项"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoraReduceRank · 接线图](art/node-126.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +125,7 @@ flowchart LR
 
 工作流标识 `LTX2AttentionTunerPatch`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 Attention Tuner Patch"]
-    A["model · MODEL<br/>blocks · STRING<br/>video_scale · FLOAT<br/>audio_scale · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 Attention Tuner Patch · 接线图](art/node-127.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,15 +144,7 @@ flowchart LR
 
 工作流标识 `LTX2AudioLatentNormalizingSampling`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 Audio Latent Normalizing Sampling"]
-    A["model · MODEL<br/>audio_normalization_factors · STRING"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 Audio Latent Normalizing Sampling · 接线图](art/node-128.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,15 +158,7 @@ flowchart LR
 
 工作流标识 `LTX2BlockLoraSelect`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 Block Lora Select"]
-    A["blocks.0. · FLOAT<br/>blocks.1. · FLOAT<br/>blocks.2. · FLOAT<br/>blocks.3. · FLOAT<br/>另有 44 项"] -->|必填| N
-    N -->|输出| Z["blocks · SELECTEDDITBLOCKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 Block Lora Select · 接线图](art/node-129.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -292,17 +218,7 @@ flowchart LR
 
 工作流标识 `LTX2LoraLoaderAdvanced`　·　菜单 `KJNodes/ltxv`
 
-```mermaid
-flowchart LR
-    N["LTX2 LoRA Loader Advanced"]
-    A["lora_name · COMBO<br/>model · MODEL<br/>strength_model · FLOAT<br/>video · FLOAT<br/>另有 4 项"] -->|必填| N
-    B["opt_lora_path · STRING<br/>blocks · SELECTEDDITBLOCKS"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>rank · STRING<br/>loaded_keys_info · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX2 LoRA Loader Advanced · 接线图](art/node-130.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

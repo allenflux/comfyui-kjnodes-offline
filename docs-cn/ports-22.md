@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-21.md)　·　[下一页](ports-23.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `ModelPreviewOverrideKJ`　·　菜单 `KJNodes/sampling`
 
-```mermaid
-flowchart LR
-    N["Model Preview Override"]
-    A["model · MODEL<br/>max_resolution · INT<br/>jpeg_quality · INT<br/>suppress_default_preview · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    B["vae · VAE<br/>tiny_vae · COMBO<br/>audio_vae · VAE"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Preview Override · 接线图](art/node-211.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,17 +42,7 @@ flowchart LR
 
 工作流标识 `AddLabel`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Add Label"]
-    A["image · IMAGE<br/>text_x · INT<br/>text_y · INT<br/>height · INT<br/>另有 6 项"] -->|必填| N
-    B["caption · STRING"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Add Label · 接线图](art/node-212.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -85,15 +65,7 @@ flowchart LR
 
 工作流标识 `AppendStringsToList`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Append Strings To List"]
-    A["string1 · STRING<br/>string2 · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Append Strings To List · 接线图](art/node-213.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +79,7 @@ flowchart LR
 
 工作流标识 `CreateTextMask`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Create Text Mask"]
-    A["invert · BOOLEAN<br/>frames · INT<br/>text_x · INT<br/>text_y · INT<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Create Text Mask · 接线图](art/node-214.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,17 +104,7 @@ flowchart LR
 
 工作流标识 `Ideogram4PromptBuilderKJ`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Ideogram 4 Prompt Builder KJ"]
-    A["width · INT<br/>height · INT<br/>high_level_description · STRING<br/>background · STRING<br/>另有 11 项"] -->|必填| N
-    B["image · IMAGE<br/>import_json · STRING<br/>bboxes · BOUNDING_BOX"] -->|可选| N
-    N -->|输出| Z["prompt · STRING<br/>preview · IMAGE<br/>bboxes · BOUNDING_BOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Ideogram 4 Prompt Builder KJ · 接线图](art/node-215.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,15 +138,7 @@ flowchart LR
 
 工作流标识 `ImageBatchTestPattern`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["ImageBatchTestPattern"]
-    A["batch_size · INT<br/>start_from · INT<br/>text_x · INT<br/>text_y · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageBatchTestPattern · 接线图](art/node-216.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,17 +158,7 @@ flowchart LR
 
 工作流标识 `JoinStringMulti`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Join String Multi"]
-    A["inputcount · INT<br/>string_1 · STRING<br/>delimiter · STRING<br/>return_list · BOOLEAN"] -->|必填| N
-    B["string_2 · STRING"] -->|可选| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Join String Multi · 接线图](art/node-217.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +175,7 @@ flowchart LR
 
 工作流标识 `JoinStrings`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Join Strings"]
-    A["delimiter · STRING"] -->|必填| N
-    B["string1 · STRING<br/>string2 · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Join Strings · 接线图](art/node-218.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -264,17 +190,7 @@ flowchart LR
 
 工作流标识 `SomethingToString`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Something To String"]
-    A["input · *"] -->|必填| N
-    B["prefix · STRING<br/>suffix · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Something To String · 接线图](art/node-219.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -289,15 +205,7 @@ flowchart LR
 
 工作流标识 `Superprompt`　·　菜单 `KJNodes/text`
 
-```mermaid
-flowchart LR
-    N["Superprompt"]
-    A["instruction_prompt · STRING<br/>prompt · STRING<br/>max_new_tokens · INT"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Superprompt · 接线图](art/node-220.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

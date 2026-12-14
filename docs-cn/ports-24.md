@@ -1,4 +1,4 @@
-# ComfyUI-KJNodes · 接线图册
+# KJNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-23.md)　·　[下一页](ports-25.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `WanChunkFeedForward`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["Wan Chunk FeedForward"]
-    A["model · MODEL<br/>chunks · INT<br/>dim_threshold · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Wan Chunk FeedForward · 接线图](art/node-231.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `Wan21BlockLoraSelect`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["Wan21 Block Lora Select"]
-    A["blocks.0. · FLOAT<br/>blocks.1. · FLOAT<br/>blocks.2. · FLOAT<br/>blocks.3. · FLOAT<br/>另有 36 项"] -->|必填| N
-    N -->|输出| Z["blocks · SELECTEDDITBLOCKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Wan21 Block Lora Select · 接线图](art/node-232.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +88,7 @@ flowchart LR
 
 工作流标识 `WanVideoEnhanceAVideoKJ`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["WanVideo Enhance A Video (native)"]
-    A["model · MODEL<br/>latent · LATENT<br/>weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![WanVideo Enhance A Video (native) · 接线图](art/node-233.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +103,7 @@ flowchart LR
 
 工作流标识 `WanVideoMemoryEfficientSageAttentionPatch`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["WanVideo Mem Eff Sage Attention Patch"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![WanVideo Mem Eff Sage Attention Patch · 接线图](art/node-234.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,17 +116,7 @@ flowchart LR
 
 工作流标识 `WanVideoNAG`　·　菜单 `KJNodes/wan`
 
-```mermaid
-flowchart LR
-    N["WanVideoNAG"]
-    A["model · MODEL<br/>conditioning · CONDITIONING<br/>nag_scale · FLOAT<br/>nag_alpha · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["input_type · COMBO<br/>inplace · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![WanVideoNAG · 接线图](art/node-235.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,17 +135,7 @@ flowchart LR
 
 工作流标识 `MaskOrImageToWeight`　·　菜单 `KJNodes/weights`
 
-```mermaid
-flowchart LR
-    N["Mask Or Image To Weight"]
-    A["output_type · COMBO"] -->|必填| N
-    B["images · IMAGE<br/>masks · MASK"] -->|可选| N
-    N -->|输出| Z["FLOAT<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Or Image To Weight · 接线图](art/node-236.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,17 +151,7 @@ flowchart LR
 
 工作流标识 `SplineEditor`　·　菜单 `KJNodes/weights`
 
-```mermaid
-flowchart LR
-    N["Spline Editor"]
-    A["points_store · STRING<br/>coordinates · STRING<br/>mask_width · INT<br/>mask_height · INT<br/>另有 6 项"] -->|必填| N
-    B["min_value · FLOAT<br/>max_value · FLOAT<br/>bg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["mask · MASK<br/>coord_str · STRING<br/>float · FLOAT<br/>count · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Spline Editor · 接线图](art/node-237.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -242,17 +180,7 @@ flowchart LR
 
 工作流标识 `WeightScheduleConvert`　·　菜单 `KJNodes/weights`
 
-```mermaid
-flowchart LR
-    N["Weight Schedule Convert"]
-    A["input_values · FLOAT<br/>output_type · COMBO<br/>invert · BOOLEAN<br/>repeat · INT"] -->|必填| N
-    B["remap_to_frames · INT<br/>interpolation_curve · FLOAT<br/>remap_values · BOOLEAN<br/>remap_min · FLOAT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["FLOAT<br/>STRING<br/>INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Weight Schedule Convert · 接线图](art/node-238.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -275,15 +203,7 @@ flowchart LR
 
 工作流标识 `WeightScheduleExtend`　·　菜单 `KJNodes/weights`
 
-```mermaid
-flowchart LR
-    N["Weight Schedule Extend"]
-    A["input_values_1 · FLOAT<br/>input_values_2 · FLOAT<br/>output_type · COMBO"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Weight Schedule Extend · 接线图](art/node-239.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -298,15 +218,7 @@ flowchart LR
 
 工作流标识 `DifferentialDiffusionAdvanced`　·　菜单 `_for_testing`
 
-```mermaid
-flowchart LR
-    N["Differential Diffusion Advanced"]
-    A["model · MODEL<br/>samples · LATENT<br/>mask · MASK<br/>multiplier · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Differential Diffusion Advanced · 接线图](art/node-240.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
